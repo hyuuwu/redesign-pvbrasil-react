@@ -15,6 +15,11 @@ export const CONTACT = {
     { days: "Sábado", time: "08:00 - 15:00" },
     { days: "Domingo", time: null },
   ],
+  // Redes sociais exibidas no rodapé. Para remover uma, apague a linha.
+  social: [
+    { name: "Instagram", url: "https://www.instagram.com/pvbrasilimportacao/" },
+    { name: "Facebook", url: "https://www.facebook.com/pvbrasilimportacao" },
+  ],
 };
 
 export function whatsappLink(number, message) {
