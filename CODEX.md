@@ -2,7 +2,8 @@
 
 ## 📌 Project Overview
 - **Project Name**: PV Brasil Importação - Web Application Redesign
-- **Type**: Institutional Wholesale Product Showcase & Corporate Site
+- **Type**: Institutional & Wholesale (B2B) Corporate Site
+- **Scope**: No product catalog and no prices — do not add them. Contact info, hours and social links live in `src/data/contact.js`.
 - **Tech Stack**:
   - **Framework**: React 19 (`react`, `react-dom`)
   - **Build Tool**: Vite 8 (`vite`, `@vitejs/plugin-react`)
@@ -24,20 +25,14 @@
 
 ---
 
-## ⚠️ Critical Business Rules
-1. **NO PRICES**: This is an institutional B2B wholesale catalog. Products MUST ONLY display **Photo**, **Name**, and **SKU Code**. NEVER display prices.
-2. **Product Photos**: Ensure image containers use `object-contain` with clean neutral backgrounds to prevent aspect ratio distortion or stretching.
-3. **Data Source**: Product listings and catalog data are loaded via static JSON (`/data/catalog.json`) in memory for ultra-fast, zero-delay client rendering.
-
----
-
 ## 📂 Project Directory Map
 ```
-/home/luiz/redesign-pvbrasil-react/
-├── public/                # Static assets & catalog data (/data/catalog.json)
+redesign-pvbrasil-react/
+├── public/                # Static assets (images, video, icons)
 ├── src/
 │   ├── components/        # Reusable UI components (Navbar, Footer, etc.)
-│   ├── pages/             # Route pages (Home, About, Location, Partners, Products)
+│   ├── data/              # Contact info, hours & social links (contact.js)
+│   ├── pages/             # Route pages (Home, About, Location, Partners, Wholesale, Contact)
 │   ├── App.jsx            # Main app router component
 │   ├── index.css          # Tailwind CSS directives & global styles
 │   └── main.jsx           # React app entry point

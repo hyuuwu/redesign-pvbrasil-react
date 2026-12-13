@@ -2,6 +2,25 @@ import { Link } from "react-router-dom";
 import { CONTACT, formatPhone, whatsappLink } from "../data/contact";
 import { NAV_LINKS } from "./navLinks";
 
+const ICON_PATHS = {
+  Instagram: (
+    <>
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
+    </>
+  ),
+  Facebook: <path d="M15 8h-2a2 2 0 0 0-2 2v11M8 13h6" />,
+};
+
+function SocialIcon({ name }) {
+  return (
+    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {ICON_PATHS[name]}
+    </svg>
+  );
+}
+
 export default function Footer() {
   return (
     <footer className="w-full border-t border-outline-variant bg-surface-container-lowest">
@@ -13,6 +32,22 @@ export default function Footer() {
           <p className="max-w-xs font-body-md text-sm text-on-surface-variant">
             Distribuidora e atacadista de eletrônicos, informática e telefonia na Bahia.
           </p>
+          <ul className="flex gap-3" aria-label="Redes sociais">
+            {CONTACT.social.map((item) => (
+              <li key={item.name}>
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={item.name}
+                  title={item.name}
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant text-on-surface-variant transition-colors hover:border-electric-cyan hover:text-electric-cyan"
+                >
+                  <SocialIcon name={item.name} />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <nav aria-label="Rodapé">

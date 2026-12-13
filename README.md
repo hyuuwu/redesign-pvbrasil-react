@@ -17,11 +17,10 @@ Website feito para a empresa PV Brasil, criado em React, Tailwind CSS e Vite.
 | `/atacado` | Atacado (canal B2B, passo a passo, FAQ) |
 | `/contato` | Contato (formulário que abre o WhatsApp do setor certo) |
 
-Telefones, e-mail, endereço e horários ficam em `src/data/contact.js`; os links do menu e do rodapé, em `src/components/navLinks.js`.
+Telefones, e-mail, endereço, horários e redes sociais ficam em `src/data/contact.js`; os links do menu e do rodapé, em `src/components/navLinks.js`.
+
+## Deploy
+Hospedado no Cloudflare Pages (build: `npm run build`, saída: `dist`). Como o projeto não tem um `404.html`, o Pages já serve o `index.html` para qualquer rota, então as rotas do React Router funcionam sem configuração extra. Não adicione um `404.html` em `public/`, senão esse comportamento para.
 
 ## O que ainda falta
-- Confirmar com a PV Brasil os textos da trajetória em `src/pages/About.jsx`
-- Catálogo de produtos (`/data/catalog.json` citado no CODEX.md) — precisa dos dados reais (foto, nome, SKU; sem preços)
 - Página de Serviços / Projetos, se ainda fizer sentido
-- Links de redes sociais (Instagram etc.) no rodapé
-- Configurar o servidor de produção para redirecionar todas as rotas para `index.html` (SPA)
